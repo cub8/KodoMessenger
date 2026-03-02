@@ -26,7 +26,7 @@ gem 'view_component', '~> 4.4' # Turn partials to components passwords.
 
 group :development, :test do
   gem 'binding_of_caller', '~> 2.0' # Allows to grab bindings from higher up the call stack
-  gem 'brakeman', '~> 8.0.2', require: false # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
+  gem 'brakeman', '~> 8.0.4', require: false # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
   gem 'bundler-audit', '~> 0.9', require: false # Audits gems for known security defects (use config/bundler-audit.yml to ignore issues)
   gem 'debug', '~> 1.11', platforms: %i[mri windows], require: 'debug/prelude' # Debugging
   gem 'factory_bot', '~> 6.5.6' # Defining and using `factories
