@@ -17,7 +17,7 @@ gem 'puma', '>= 5.0' # Use the Puma web server [https://github.com/puma/puma]
 gem 'rails', '~> 8.1.2' # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem 'solid_cable', '~> 3.0' # Broadcasting data
 gem 'solid_cache', '~> 1.0' # Caching
-gem 'solid_queue', '~> 1.3' # Queues
+gem 'solid_queue', '~> 1.4' # Queues
 gem 'stimulus-rails', '~> 1.3' # Hotwire's modest JavaScript framework [https://stimulus.hotwired.dev]
 gem 'thruster', '~> 0.1', require: false # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem 'turbo-rails', '~> 2.0' # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
