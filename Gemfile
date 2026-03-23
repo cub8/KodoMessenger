@@ -4,7 +4,7 @@
 
 source 'https://rubygems.org'
 
-gem 'bcrypt', '~> 3.1.21' # For safely handling
+gem 'bcrypt', '~> 3.1.22' # For safely handling
 gem 'bootsnap', '~> 1.23', require: false # Reduces boot times through caching; required in config/boot.rb
 gem 'cssbundling-rails', '~> 1.4.3' # Bundle and process CSS [https://github.com/rails/cssbundling-rails]
 gem 'haml-rails', '~> 3.0' # For writing html
