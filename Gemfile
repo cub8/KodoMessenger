@@ -22,7 +22,7 @@ gem 'stimulus-rails', '~> 1.3' # Hotwire's modest JavaScript framework [https://
 gem 'thruster', '~> 0.1', require: false # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem 'turbo-rails', '~> 2.0' # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem 'tzinfo-data', '~> 1.2025', platforms: %i[windows jruby] # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
-gem 'view_component', '~> 4.4' # Turn partials to components passwords.
+gem 'view_component', '~> 4.6' # Turn partials to components passwords.
 
 group :development, :test do
   gem 'binding_of_caller', '~> 2.0' # Allows to grab bindings from higher up the call stack
