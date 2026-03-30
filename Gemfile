@@ -14,7 +14,7 @@ gem 'kamal', '~> 2.10', require: false # Deploy this application anywhere as a D
 gem 'pg', '~> 1.6' # Use postgresql as the database for Active Record
 gem 'propshaft', '~> 1.3' # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem 'puma', '>= 5.0' # Use the Puma web server [https://github.com/puma/puma]
-gem 'rails', '~> 8.1.2' # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
+gem 'rails', '~> 8.1.3' # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem 'solid_cable', '~> 3.0' # Broadcasting data
 gem 'solid_cache', '~> 1.0' # Caching
 gem 'solid_queue', '~> 1.3' # Queues
